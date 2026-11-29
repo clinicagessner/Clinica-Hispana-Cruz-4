@@ -6,7 +6,7 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz4.com/` (prefijo de URL), cuenta **clinicahispanacruz4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-28; URL Inspection API, datos ANTIGUOS del 2026-11-26: antiguos (2026-11-26): --sin-fetch):** 78 de 108 URLs del sitemap indexadas · 30 sin indexar (15 descubierta sin indexar · 10 desconocida · 5 rastreada sin indexar).
+**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-26: antiguos (2026-11-26): --sin-fetch):** 78 de 108 URLs del sitemap indexadas · 30 sin indexar (15 descubierta sin indexar · 10 desconocida · 5 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -58,15 +58,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/services/ultrasonido  — cambiada 2026-11-18
 
-## Tanda 68 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026
-- [ ] https://www.clinicahispanacruz4.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz4.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz4.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz4.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-11-27
-- [ ] https://www.clinicahispanacruz4.com/services/prueba-strep  — cambiada 2026-11-24
-- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-strep  — cambiada 2026-11-24
+## Tanda 68 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicahispanacruz4.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz4.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz4.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz4.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz4.com/  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz4.com/services/prueba-strep  — cambiada 2026-11-24
+- [x] https://www.clinicahispanacruz4.com/en/services/prueba-strep  — cambiada 2026-11-24
 
 ## Tanda 69
 
