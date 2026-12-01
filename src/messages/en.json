@@ -120,7 +120,8 @@
     "trustNoAppointment": "No appointment",
     "trustSpanish": "100% in Spanish",
     "trustHours": "9 AM – 9 PM",
-    "trustEveryDay": "All 7 days"
+    "trustEveryDay": "All 7 days",
+    "relatedPostsTitle": "Articles about this service"
   },
   "testimonials": {
     "title": "What Our Patients Say",

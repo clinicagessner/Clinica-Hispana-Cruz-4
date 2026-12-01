@@ -120,7 +120,8 @@
     "trustNoAppointment": "Sin cita previa",
     "trustSpanish": "100% en español",
     "trustHours": "9 AM – 9 PM",
-    "trustEveryDay": "Los 7 días"
+    "trustEveryDay": "Los 7 días",
+    "relatedPostsTitle": "Artículos sobre este servicio"
   },
   "testimonials": {
     "title": "Lo Que Dicen Nuestros Pacientes",

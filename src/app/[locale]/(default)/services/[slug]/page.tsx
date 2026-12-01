@@ -43,6 +43,7 @@ import { getServiceFAQs } from "@/lib/service-faqs";
 import { JsonLdBreadcrumb, JsonLdMedicalProcedure, JsonLdFAQ, JsonLdMedicalWebPage, JsonLdMedicalClinicRef } from "@/components/seo/json-ld";
 import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
 import { I693_SERVICE_SLUGS } from "@/lib/pausas";
+import { getPostsForService } from "@/lib/blog";
 
 const iconMap: Record<string, React.ElementType> = {
   Stethoscope,
@@ -131,6 +132,7 @@ export default async function ServicePage({ params }: Props) {
   setRequestLocale(locale);
 
   const t = await getTranslations("services");
+  const servicePosts = getPostsForService(slug, locale);
   const rawService = SERVICES.find((s) => s.slug === slug);
 
   if (!rawService) {
@@ -402,6 +404,39 @@ export default async function ServicePage({ params }: Props) {
                     </Link>
                   );
                 })}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Artículos sobre este servicio */}
+        {servicePosts.length > 0 && (
+          <section className="py-12 md:py-16">
+            <div className="container mx-auto px-4">
+              <h2 className="text-2xl md:text-3xl font-heading font-bold text-slate-dark mb-8 text-center">
+                {t("relatedPostsTitle")}
+              </h2>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                {servicePosts.map((post) => (
+                  <Link
+                    key={post.slug}
+                    href={`${locale === "en" ? "/en" : ""}/blog/${post.slug}`}
+                    className="group block h-full bg-white rounded-2xl p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-light hover:border-blue-light"
+                  >
+                    <article>
+                      <h3 className="font-heading font-bold text-slate-dark mb-2 group-hover:text-blue-primary transition-colors">
+                        {post.title}
+                      </h3>
+                      <p className="text-sm text-muted-foreground line-clamp-2 mb-3">
+                        {post.description}
+                      </p>
+                      <span className="inline-flex items-center gap-1 text-blue-primary font-medium text-sm group-hover:gap-2 transition-all">
+                        {t("learnMore")}
+                        <ArrowRight className="size-4" weight="bold" />
+                      </span>
+                    </article>
+                  </Link>
+                ))}
               </div>
             </div>
           </section>

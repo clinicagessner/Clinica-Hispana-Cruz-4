@@ -71,3 +71,13 @@ export function getRelatedPosts(slug: string, locale: string = "es", limit: numb
     (_, i) => posts[(position + i + 1) % posts.length]
   );
 }
+
+/**
+ * Posts que enlazan a /services/<slug> en el cuerpo. Alimenta el bloque
+ * «Artículos sobre este servicio» (enlace servicio → post), para que ningún
+ * post dependa solo del blog para que Google lo encuentre.
+ */
+export function getPostsForService(serviceSlug: string, locale: string = "es"): BlogPost[] {
+  const link = new RegExp(`/services/${serviceSlug}(?![\\w-])`);
+  return getBlogPosts(locale).filter((post) => link.test(post.content));
+}
