@@ -44,6 +44,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   facebook: "https://www.facebook.com/clinicahispanacruz4",
   instagram: "https://www.instagram.com/clinicahispcruz4/",
   youtube: "https://www.youtube.com/@ClinicaHispanaCruz4",
+  yelp: "https://www.yelp.com/biz/clinica-hispana-cruz-4-houston",
   tiktok: "https://www.tiktok.com/@clinica.cruz.4",
 };
 

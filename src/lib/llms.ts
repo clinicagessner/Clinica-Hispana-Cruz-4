@@ -59,6 +59,7 @@ function socials(): string {
     `- [Instagram](${SOCIAL_LINKS.instagram})`,
     `- [YouTube](${SOCIAL_LINKS.youtube})`,
     `- [TikTok](${SOCIAL_LINKS.tiktok})`,
+    `- [Yelp](${SOCIAL_LINKS.yelp})`,
     `- [Google Business Profile](${CONTACT_INFO.googleMapsUrl})`,
   ].join("\n");
 }
