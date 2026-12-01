@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-12-01T22:50:07.891Z",
+        "reason": "user confirmed 2026-12-01: mantener el estilo de borde lateral de Cruz 4"
+      }
+    ]
+  }
+}
