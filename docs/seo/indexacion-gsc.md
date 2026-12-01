@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 59 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)  📨 ENVIADA 01/12/2026
 
+- [ ] https://www.clinicahispanacruz4.com/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
+- [ ] https://www.clinicahispanacruz4.com/en/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
 - [ ] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-11-18
@@ -23,8 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-11-18
 
 ## Tanda 60 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)
 
@@ -57,6 +57,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/services/tiroides  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/services/ultrasonido  — cambiada 2026-11-18
+
+## Tanda 70 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
+- [ ] https://www.clinicahispanacruz4.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
 
 ## Tanda 69
 
