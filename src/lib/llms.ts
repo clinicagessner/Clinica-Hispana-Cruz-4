@@ -60,6 +60,7 @@ function socials(): string {
     `- [YouTube](${SOCIAL_LINKS.youtube})`,
     `- [TikTok](${SOCIAL_LINKS.tiktok})`,
     `- [Yelp](${SOCIAL_LINKS.yelp})`,
+    `- [Pinterest](${SOCIAL_LINKS.pinterest})`,
     `- [Google Business Profile](${CONTACT_INFO.googleMapsUrl})`,
   ].join("\n");
 }
