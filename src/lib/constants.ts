@@ -48,6 +48,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   pinterest: "https://www.pinterest.com/clinicahispanacruz4/",
   nextdoor: "https://nextdoor.com/page/clinica-hispana-cruz-4-houston-tx/",
   tiktok: "https://www.tiktok.com/@clinica.cruz.4",
+  x: "https://x.com/ClinicaCruz4",
 };
 
 // Reviews reales vienen LIVE de getGooglePlaceData() (Places API New).

@@ -62,6 +62,7 @@ function socials(): string {
     `- [Yelp](${SOCIAL_LINKS.yelp})`,
     `- [Pinterest](${SOCIAL_LINKS.pinterest})`,
     `- [Nextdoor](${SOCIAL_LINKS.nextdoor})`,
+    `- [X](${SOCIAL_LINKS.x})`,
     `- [Google Business Profile](${CONTACT_INFO.googleMapsUrl})`,
   ].join("\n");
 }

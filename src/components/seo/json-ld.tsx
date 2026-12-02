@@ -106,6 +106,7 @@ export async function JsonLdMedicalClinic() {
           SOCIAL_LINKS.yelp,
           SOCIAL_LINKS.pinterest,
           SOCIAL_LINKS.nextdoor,
+          SOCIAL_LINKS.x,
         ].filter(Boolean),
         // Houston (área de la ficha) y los barrios del suroeste que nombra el sitio.
         areaServed: [
