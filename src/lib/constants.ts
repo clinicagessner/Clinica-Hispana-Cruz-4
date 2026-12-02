@@ -46,6 +46,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   youtube: "https://www.youtube.com/@ClinicaHispanaCruz4",
   yelp: "https://www.yelp.com/biz/clinica-hispana-cruz-4-houston",
   pinterest: "https://www.pinterest.com/clinicahispanacruz4/",
+  nextdoor: "https://nextdoor.com/page/clinica-hispana-cruz-4-houston-tx/",
   tiktok: "https://www.tiktok.com/@clinica.cruz.4",
 };
 
