@@ -55,18 +55,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz4.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
 
-## Tanda 72 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026
+## Tanda 72 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz4.com/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.clinicahispanacruz4.com/en/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz4.com/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicahispanacruz4.com/en/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-11-18
 
 ## Tanda 73
 
