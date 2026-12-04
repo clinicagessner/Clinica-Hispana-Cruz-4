@@ -6,31 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz4.com/` (prefijo de URL), cuenta **clinicahispanacruz4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 78 de 110 URLs del sitemap indexadas · 32 sin indexar (14 descubierta sin indexar · 11 desconocida · 5 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 78 de 110 URLs del sitemap indexadas · 32 sin indexar (14 descubierta sin indexar · 11 desconocida · 5 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 13 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
+14 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
 <!-- /tandas:auto -->
 
-## Tanda 59 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)
+## Tanda 59 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)  📨 ENVIADA 04/12/2026
 
 - [ ] https://www.clinicahispanacruz4.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-11-18
-
-## Tanda 60 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)
-
 - [ ] https://www.clinicahispanacruz4.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-18
-
-## Tanda 61 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)
-
 - [ ] https://www.clinicahispanacruz4.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-11-18
+
+## Tanda 61 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)
+
 - [ ] https://www.clinicahispanacruz4.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-18
 
@@ -54,19 +51,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz4.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
-
-## Tanda 72 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
-
-- [x] https://www.clinicahispanacruz4.com  — cambiada 2026-12-01
-- [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-01
-- [x] https://www.clinicahispanacruz4.com/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
-- [x] https://www.clinicahispanacruz4.com/en/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
-- [x] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-11-18
 
 ## Tanda 73
 
@@ -428,3 +412,16 @@ Sitemap `sitemap.xml` enviado por última vez el 2026-06-21 (0 errores). Detalle
 - [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-11-27
 - [x] https://www.clinicahispanacruz4.com/services/prueba-strep  — cambiada 2026-11-24
 - [x] https://www.clinicahispanacruz4.com/en/services/prueba-strep  — cambiada 2026-11-24
+
+## Tanda 72 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
+
+- [x] https://www.clinicahispanacruz4.com  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz4.com/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicahispanacruz4.com/en/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/services/unas-encarnadas  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-11-18
