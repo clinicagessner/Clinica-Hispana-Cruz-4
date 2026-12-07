@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 61 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)  📨 ENVIADA 06/12/2026
+## Tanda 61 — cambios del 2026-11-18 (textos viejos de §9: equipo médico, sin especialistas ni precio fijo)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/services/examen-heces  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/services/prueba-tuberculosis  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-tuberculosis  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/services/salud-hombre  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/services/tiroides  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/services/tiroides  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/services/examen-heces  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/services/prueba-tuberculosis  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/services/prueba-tuberculosis  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/services/salud-hombre  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/services/tiroides  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/services/tiroides  — cambiada 2026-11-18
 
 ## Tanda 64 — cambios del 2026-11-24 (devueltas de la tanda 58 por el post del blog semanal)
 
