@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 64 — cambios del 2026-11-24 (devueltas de la tanda 58 por el post del blog semanal)  📨 ENVIADA 08/12/2026
 
+- [ ] https://www.clinicahispanacruz4.com/blog/examen-fisico-escolar-deportivo-semestre-enero  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz4.com/en/blog/examen-fisico-escolar-deportivo-semestre-enero  — cambiada 2026-12-08 (post nuevo del blog semanal)
 - [ ] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/services/ultrasonido  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
