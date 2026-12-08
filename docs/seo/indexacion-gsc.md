@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 64 — cambios del 2026-11-24 (devueltas de la tanda 58 por el post del blog semanal)  📨 ENVIADA 08/12/2026
+## Tanda 64 — cambios del 2026-11-24 (devueltas de la tanda 58 por el post del blog semanal)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/blog/examen-fisico-escolar-deportivo-semestre-enero  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz4.com/en/blog/examen-fisico-escolar-deportivo-semestre-enero  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/services/ultrasonido  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz4.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz4.com/blog/examen-fisico-escolar-deportivo-semestre-enero  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz4.com/en/blog/examen-fisico-escolar-deportivo-semestre-enero  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/services/ultrasonido  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz4.com/en/blog/ginecologos-hispanos-houston-hablan-espanol  — cambiada 2026-12-01
 
 ## Tanda 73
 
