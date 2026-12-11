@@ -6,42 +6,66 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz4.com/` (prefijo de URL), cuenta **clinicahispanacruz4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-09; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 78 de 112 URLs del sitemap indexadas · 34 sin indexar (13 desconocida · 12 descubierta sin indexar · 7 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-11; URL Inspection API, datos ANTIGUOS del 2026-09-29: antiguos (2026-09-29): --sin-fetch):** 57 de 112 URLs del sitemap indexadas · 55 sin indexar (25 descubierta sin indexar · 20 sin datos · 6 desconocida · 4 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 23 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 37 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
+17 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 73
+## Tanda 76 — cambios del 2026-12-11 (promo chequeos en familia)
 
-- [ ] https://www.clinicahispanacruz4.com/services/examenes-sangre  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 5 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/suturas-heridas  — cambiada 2026-09-30 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-10-16 · 3 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/drenaje-abscesos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-19 · 1 impr.
+- [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-11
+- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-11
+- [ ] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-12-11
+- [ ] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-12-11
+
+## Tanda 77
+
+- [ ] https://www.clinicahispanacruz4.com/blog/bulto-debajo-de-la-piel-quiste-lipoma-ganglio  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/celulitis-infeccion-de-la-piel-roja-caliente-hinchada  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/embarazo-temporada-gripe-vacuna-sintomas-alarma  — cambiada 2026-10-06 · sin datos de inspección · pedida 2026-10-11 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/piedras-en-el-rinon-o-infeccion-dolor-de-costado  — cambiada 2026-10-15 · sin datos de inspección · pedida 2026-10-18 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/prostata-agrandada-o-cancer-diferencias-psa  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/ronchas-y-sarpullidos-en-ninos-alergia-virus-o-picaduras  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/sal-comida-de-casa-bajar-la-presion  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-26 · descubierta sin indexar · pedida 2026-11-26 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/anticonceptivos  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/cirugias-menores  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/curacion-heridas  — cambiada 2026-09-30 · desconocida · pedida 2026-11-04 · 0 impr.
+
+## Tanda 78
+
+- [ ] https://www.clinicahispanacruz4.com/services/curacion-heridas  — cambiada 2026-09-30 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/electrocardiograma  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/enfermedades-respiratorias  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · rastreada 2026-06-21 · rastreada sin indexar · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/examen-dot  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
-
-## Tanda 74
-
+- [ ] https://www.clinicahispanacruz4.com/services/examen-dot  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/farmacia  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/infecciones-urinarias  — cambiada 2026-10-15 · desconocida · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/services/infecciones-urinarias  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-09-30 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services  — cambiada 2026-09-30 · rastreada 2026-09-27 · rastreada sin indexar · pedida 2026-11-11 · 10 impr.
+- [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-09-29 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services  — cambiada 2026-09-29 · rastreada 2026-09-27 · rastreada sin indexar · pedida 2026-11-11 · 53 impr.
+
+## Tanda 79
+
+- [ ] https://www.clinicahispanacruz4.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-04 · rastreada 2026-07-18 · rastreada sin indexar · pedida 2026-10-20 · 1 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/bulto-debajo-de-la-piel-quiste-lipoma-ganglio  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/celulitis-infeccion-de-la-piel-roja-caliente-hinchada  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/embarazo-temporada-gripe-vacuna-sintomas-alarma  — cambiada 2026-10-06 · sin datos de inspección · pedida 2026-10-20 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/piedras-en-el-rinon-o-infeccion-dolor-de-costado  — cambiada 2026-10-15 · sin datos de inspección · pedida 2026-10-18 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/prostata-agrandada-o-cancer-diferencias-psa  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/ronchas-y-sarpullidos-en-ninos-alergia-virus-o-picaduras  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/blog/sal-comida-de-casa-bajar-la-presion  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/alergias  — cambiada 2026-09-29 · descubierta sin indexar · pedida 2026-10-21 · 0 impr.
+
+## Tanda 80
+
 - [ ] https://www.clinicahispanacruz4.com/en/services/anticonceptivos  — cambiada 2026-11-18 · desconocida · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · desconocida · pedida 2026-11-24 · 0 impr.
-
-## Tanda 75
-
-- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · desconocida · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-04 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/suturas-heridas  — cambiada 2026-09-30 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 
