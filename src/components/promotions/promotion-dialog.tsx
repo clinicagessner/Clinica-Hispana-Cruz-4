@@ -13,6 +13,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Tag,
+  MessageCircle,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CONTACT_INFO } from "@/lib/constants";
@@ -182,6 +183,22 @@ export function PromotionDialog({
 
                 {/* CTAs */}
                 <div className="mt-1 flex flex-col gap-3">
+                  {active.whatsapp && (
+                    <Button
+                      asChild
+                      size="lg"
+                      className="w-full gap-2 bg-[#1A7F45] text-white hover:bg-[#156B3A]"
+                    >
+                      <a
+                        href={`https://wa.me/${active.whatsapp.number}?text=${encodeURIComponent(active.whatsapp.text)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <MessageCircle className="size-5" aria-hidden="true" />
+                        {text(active.whatsapp.label, active.whatsapp.labelEn)}
+                      </a>
+                    </Button>
+                  )}
                   <Button
                     asChild
                     size="lg"
