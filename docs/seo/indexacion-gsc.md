@@ -13,16 +13,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 80 — cambios del 2026-12-13 (aviso de I-693 pausado (análisis diario))  📨 ENVIADA 13/12/2026
+## Tanda 80 — cambios del 2026-12-13 (aviso de I-693 pausado (análisis diario))  📨 ENVIADA 13/12/2026  ✅ PEDIDA 13/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-13
-- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-13
-- [ ] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-12-13
-- [ ] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-12-13
-- [ ] https://www.clinicahispanacruz4.com/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-12-13
-- [ ] https://www.clinicahispanacruz4.com/en/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-12-13
-- [ ] https://www.clinicahispanacruz4.com/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
-- [ ] https://www.clinicahispanacruz4.com/en/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/en/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
+- [x] https://www.clinicahispanacruz4.com/en/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
 
 ## Tanda 77
 
