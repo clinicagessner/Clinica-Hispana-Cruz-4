@@ -21,6 +21,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-12-13
 - [ ] https://www.clinicahispanacruz4.com/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-12-13
 - [ ] https://www.clinicahispanacruz4.com/en/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-12-13
+- [ ] https://www.clinicahispanacruz4.com/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
+- [ ] https://www.clinicahispanacruz4.com/en/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
 
 ## Tanda 77
 
