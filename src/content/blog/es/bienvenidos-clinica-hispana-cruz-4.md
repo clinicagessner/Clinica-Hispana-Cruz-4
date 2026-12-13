@@ -35,7 +35,7 @@ El equipo médico de la clínica cubre la mayoría de las necesidades de una fam
 
 **Consultas y enfermedades comunes.** Gripe, infecciones de garganta y de orina, alergias, tiroides, y el seguimiento de [diabetes, presión alta y colesterol](/services/condiciones-cronicas).
 
-**Exámenes y trámites.** [Examen médico de inmigración I-693](/services/examenes-inmigracion) con médico autorizado por USCIS (Civil Surgeon); [examen DOT](/services/examen-dot) para licencia comercial; [físicos escolares y deportivos](/services/examen-fisico-escolar); pruebas de tuberculosis y de alcohol y drogas.
+**Exámenes y trámites.** [Examen médico de inmigración I-693](/services/examenes-inmigracion) con médico autorizado por USCIS (Civil Surgeon), temporalmente pausado hasta nuevo aviso; [examen DOT](/services/examen-dot) para licencia comercial; [físicos escolares y deportivos](/services/examen-fisico-escolar); pruebas de tuberculosis y de alcohol y drogas.
 
 **Laboratorio e imagen en el mismo lugar.** [Análisis de sangre](/services/examenes-sangre), orina y heces, [ultrasonido](/services/ultrasonido) y [electrocardiograma](/services/electrocardiograma).
 

@@ -35,7 +35,7 @@ The clinic's medical team covers most of what a family needs without sending you
 
 **Everyday illness.** Flu, throat and urinary infections, allergies, thyroid issues, plus ongoing care for [diabetes, high blood pressure and cholesterol](/en/services/condiciones-cronicas).
 
-**Exams and paperwork.** The [I-693 immigration medical exam](/en/services/examenes-inmigracion) with a USCIS-designated Civil Surgeon; the [DOT physical](/en/services/examen-dot) for commercial drivers; [school and sports physicals](/en/services/examen-fisico-escolar); TB and alcohol and drug testing.
+**Exams and paperwork.** The [I-693 immigration medical exam](/en/services/examenes-inmigracion) with a USCIS-designated Civil Surgeon, temporarily paused until further notice; the [DOT physical](/en/services/examen-dot) for commercial drivers; [school and sports physicals](/en/services/examen-fisico-escolar); TB and alcohol and drug testing.
 
 **Lab and imaging under one roof.** [Blood work](/en/services/examenes-sangre), urine and stool tests, [ultrasound](/en/services/ultrasonido) and an [EKG](/en/services/electrocardiograma).
 

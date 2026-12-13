@@ -242,7 +242,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
         },
         {
           q: "¿Realizan exámenes de inmigración I-693?",
-          a: "Sí. Contamos con médico Civil Surgeon designado por USCIS. Hacemos el examen y entregamos el formulario I-693 oficial en sobre sellado en cuanto están todos los resultados, con todas las vacunas requeridas disponibles en la clínica.",
+          a: "Sí. Contamos con médico Civil Surgeon designado por USCIS. Hacemos el examen y entregamos el formulario I-693 oficial en sobre sellado en cuanto están todos los resultados, con todas las vacunas requeridas disponibles en la clínica. Aviso: este servicio está temporalmente pausado hasta nuevo aviso.",
         },
         {
           q: "¿Dónde están ubicados?",
@@ -400,7 +400,7 @@ export const LANDING_COPY: Record<Locale, LandingCopy> = {
         },
         {
           q: "Do you perform I-693 immigration exams?",
-          a: "Yes. We have a USCIS-designated Civil Surgeon physician. We do the exam and hand you the official I-693 form in a sealed envelope as soon as all results are in, with all required vaccines available on-site.",
+          a: "Yes. We have a USCIS-designated Civil Surgeon physician. We do the exam and hand you the official I-693 form in a sealed envelope as soon as all results are in, with all required vaccines available on-site. Notice: this service is temporarily paused until further notice.",
         },
         {
           q: "Where are you located?",
