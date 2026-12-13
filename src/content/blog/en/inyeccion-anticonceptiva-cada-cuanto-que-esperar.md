@@ -49,7 +49,7 @@ Running a few days behind happens to anyone. What matters is not letting it slid
 
 The longer the delay, the more this step matters. It isn't a scolding: it's how the method gets restarted safely.
 
-## Before your first injection
+## Before your first injection: how soon it starts working
 
 At the [birth control](/en/services/anticonceptivos) visit we review your history before recommending anything: blood pressure, migraines, smoking, past pregnancies and the medications you take, because some conditions make a method a poor fit.
 

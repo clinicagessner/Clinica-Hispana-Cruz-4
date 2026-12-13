@@ -49,7 +49,7 @@ Atrasarse unos días le pasa a cualquiera. Lo importante es no dejarlo correr y 
 
 Cuanto más largo el retraso, más importa este paso. No es un regaño: es la forma de reiniciar el método con seguridad.
 
-## Antes de la primera aplicación
+## Antes de la primera aplicación: en cuánto tiempo hace efecto
 
 En la consulta de [anticonceptivos](/services/anticonceptivos) revisamos su historial antes de recomendar nada: presión arterial, migrañas, tabaquismo, embarazos anteriores y los medicamentos que toma, porque algunas condiciones hacen que un método no sea el adecuado.
 
