@@ -6,19 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz4.com/` (prefijo de URL), cuenta **clinicahispanacruz4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-15; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 80 de 112 URLs del sitemap indexadas · 32 sin indexar (18 desconocida · 7 descubierta sin indexar · 7 rastreada sin indexar).
+**Estado (actualizado 2026-12-16; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 80 de 114 URLs del sitemap indexadas · 34 sin indexar (18 desconocida · 7 descubierta sin indexar · 7 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 25 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 84 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026  ✅ PEDIDA 15/12/2026
-
-- [x] https://www.clinicahispanacruz4.com/blog/refuerzo-tetanos-adultos-td-tdap-cuando-toca  — cambiada 2026-12-15
-- [x] https://www.clinicahispanacruz4.com/en/blog/refuerzo-tetanos-adultos-td-tdap-cuando-toca  — cambiada 2026-12-15
-
-## Tanda 81
+## Tanda 85
 
 - [ ] https://www.clinicahispanacruz4.com/services/examenes-sangre  — cambiada 2026-11-18 · desconocida · pedida 2026-11-24 · 5 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/suturas-heridas  — cambiada 2026-09-30 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-10-16 · 3 impr.
@@ -31,7 +26,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · rastreada 2026-06-21 · rastreada sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/examen-dot  — cambiada 2026-11-18 · desconocida · pedida 2026-11-21 · 0 impr.
 
-## Tanda 82
+## Tanda 86
 
 - [ ] https://www.clinicahispanacruz4.com/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/farmacia  — cambiada 2026-10-15 · desconocida · pedida 2026-11-06 · 0 impr.
@@ -44,7 +39,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/services/drenaje-abscesos  — cambiada 2026-11-18 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 
-## Tanda 83
+## Tanda 87
 
 - [ ] https://www.clinicahispanacruz4.com/en/services/examenes-sangre  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/prueba-embarazo  — cambiada 2026-11-18 · desconocida · pedida 2026-11-24 · 0 impr.
@@ -459,3 +454,8 @@ Sitemap `sitemap.xml` enviado por última vez el 2026-06-21 (0 errores). Detalle
 - [x] https://www.clinicahispanacruz4.com/en/blog/bienvenidos-clinica-hispana-cruz-4  — cambiada 2026-12-13
 - [x] https://www.clinicahispanacruz4.com/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
 - [x] https://www.clinicahispanacruz4.com/en/blog/inyeccion-anticonceptiva-cada-cuanto-que-esperar  — cambiada 2026-12-13
+
+## Tanda 84 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026  ✅ PEDIDA 15/12/2026
+
+- [x] https://www.clinicahispanacruz4.com/blog/refuerzo-tetanos-adultos-td-tdap-cuando-toca  — cambiada 2026-12-15
+- [x] https://www.clinicahispanacruz4.com/en/blog/refuerzo-tetanos-adultos-td-tdap-cuando-toca  — cambiada 2026-12-15
