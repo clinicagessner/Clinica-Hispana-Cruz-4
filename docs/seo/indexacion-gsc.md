@@ -12,10 +12,10 @@ Propiedad: `https://www.clinicahispanacruz4.com/` (prefijo de URL), cuenta **cli
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 89 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026
+## Tanda 89 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026  ✅ PEDIDA 22/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/blog/vsr-bebes-adultos-mayores-senales-de-alarma  — cambiada 2026-12-22
-- [ ] https://www.clinicahispanacruz4.com/en/blog/vsr-bebes-adultos-mayores-senales-de-alarma  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz4.com/blog/vsr-bebes-adultos-mayores-senales-de-alarma  — cambiada 2026-12-22
+- [x] https://www.clinicahispanacruz4.com/en/blog/vsr-bebes-adultos-mayores-senales-de-alarma  — cambiada 2026-12-22
 
 ## Tanda 85
 
