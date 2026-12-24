@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: MetadataProps): Promise<Metad
     : `Política de privacidad y aviso de prácticas de privacidad HIPAA de ${SITE_CONFIG.name}. Conozca cómo protegemos su información de salud.`;
 
   return {
-    title,
+    title: { absolute: `${title} | ${SITE_CONFIG.name}` },
     description,
     alternates: {
       canonical: `${SITE_CONFIG.baseUrl}${localePath}/privacy`,
