@@ -18,6 +18,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-25
 
+## Tanda 95 — cambios del 2026-12-25 (FAQ de farmacia y ginecología con redacción propia)
+
+- [ ] https://www.clinicahispanacruz4.com/services/ginecologia  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz4.com/en/services/ginecologia  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz4.com/services/farmacia  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz4.com/en/services/farmacia  — cambiada 2026-12-25
+
 ## Tanda 90
 
 - [ ] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-11-18 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-03 · 17 impr.
@@ -36,7 +43,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/examen-dot  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/examenes-inmigracion  — cambiada 2026-11-27 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/farmacia  — cambiada 2026-10-15 · desconocida · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/infecciones-urinarias  — cambiada 2026-10-15 · desconocida · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-11-18 · desconocida · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-11-18 · desconocida · pedida 2026-12-06 · 0 impr.
