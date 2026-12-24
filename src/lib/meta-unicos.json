@@ -188,5 +188,17 @@
  },
  "en|blog|atencion-medica-sin-seguro-houston": {
   "t": "Healthcare Without Insurance in Houston: Affordable Options | Cruz 4"
+ },
+ "es|pagina|services": {
+  "t": "Nuestros Servicios | Clínica Hispana Cruz 4"
+ },
+ "en|pagina|services": {
+  "t": "Our Services | Clínica Hispana Cruz 4"
+ },
+ "es|pagina|walk-in": {
+  "t": "Clínica Sin Cita Houston Abierta 9 AM-9 PM | Cruz 4"
+ },
+ "en|pagina|walk-in": {
+  "t": "Walk-in Clinic Houston Open 9 AM-9 PM | Clínica Hispana Cruz 4"
  }
 }

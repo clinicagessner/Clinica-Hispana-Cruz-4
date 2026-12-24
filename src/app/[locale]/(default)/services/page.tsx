@@ -10,6 +10,7 @@ import { seoDescription } from "@/lib/seo";
 import { getLocalizedService } from "@/lib/utils";
 import { JsonLdCollectionPage, JsonLdBreadcrumb, JsonLdMedicalClinicRef } from "@/components/seo/json-ld";
 
+import { metaUnica } from "@/lib/meta-unica";
 const categoryInfo: Record<string, { label: string; labelEn: string; iconName: string }> = {
   "medicina-general": { label: "Medicina general", labelEn: "General medicine", iconName: "Stethoscope" },
   "salud-mujer": { label: "Salud de la mujer", labelEn: "Women's health", iconName: "GenderFemale" },
@@ -24,7 +25,7 @@ type MetadataProps = {
   params: Promise<{ locale: string }>;
 };
 
-export async function generateMetadata({ params }: MetadataProps): Promise<Metadata> {
+async function metadataBase({ params }: MetadataProps): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "services" });
   const localePath = locale === "en" ? "/en" : "";
@@ -133,4 +134,9 @@ export default async function ServicesPage({ params }: Props) {
       </main>
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale } = await props.params;
+  return metaUnica(await metadataBase(props), "pagina", locale, "services");
 }

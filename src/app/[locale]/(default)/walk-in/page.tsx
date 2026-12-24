@@ -6,6 +6,7 @@ import { DEFAULT_OG_IMAGE } from "@/lib/seo";
 import { SITE_CONFIG, CONTACT_INFO } from "@/lib/constants";
 import { JsonLdBreadcrumb, JsonLdFAQ, JsonLdMedicalClinicRef } from "@/components/seo/json-ld";
 
+import { metaUnica } from "@/lib/meta-unica";
 type Props = {
   params: Promise<{ locale: string }>;
 };
@@ -193,7 +194,7 @@ const COPY = {
   },
 } as const;
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+async function metadataBase({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const c = COPY[locale as "es" | "en"] ?? COPY.es;
   const localePath = locale === "en" ? "/en" : "";
@@ -439,4 +440,9 @@ export default async function WalkInPage({ params }: Props) {
       <JsonLdFAQ questions={c.faqs.map((f) => ({ question: f.question, answer: f.answer }))} />
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale } = await props.params;
+  return metaUnica(await metadataBase(props), "pagina", locale, "walk-in");
 }
