@@ -183,7 +183,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "¿La consulta de ginecología tiene costo?",
-        "answer": "La consulta inicial es gratis; los exámenes y el tratamiento se pagan aparte, y le decimos el precio antes de hacerlos. La consulta ginecológica, el Papanicolaou y el ultrasonido se hacen en la misma clínica, y la inyección anticonceptiva se aplica en el consultorio."
+        "answer": "No se cobra la primera consulta; los exámenes y el tratamiento sí, y siempre le damos el precio antes. En Beechnut tiene la consulta de ginecología, el Papanicolaou y el ultrasonido bajo el mismo techo, y la inyección anticonceptiva se pone ahí mismo, en el consultorio."
       }
     ],
     "faqsEn": [
@@ -877,29 +877,29 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
     "faqs": [
       {
         "question": "¿La clínica tiene farmacia?",
-        "answer": "No. Al terminar su consulta enviamos la receta de forma electrónica a la farmacia que usted elija, cerca de su casa o de su trabajo, y la recoge cuando le quede mejor."
+        "answer": "No. En Beechnut no hay farmacia dentro de la clínica; cuando termina su consulta, su receta viaja por vía electrónica a la farmacia que nos diga y usted pasa por ella a la hora que pueda."
       },
       {
         "question": "¿Qué necesito para que la receta llegue a mi farmacia?",
-        "answer": "Díganos el nombre de la farmacia y la calle o la intersección donde está. Si ya compra ahí sus medicamentos de siempre, conviene elegir esa misma."
+        "answer": "Solo el nombre de la farmacia y en qué calle o esquina queda. Si es la misma donde ya surte sus medicinas habituales, mucho mejor."
       },
       {
         "question": "¿Me explican cómo tomar el medicamento?",
-        "answer": "Sí. Antes de que se vaya le decimos en español la dosis, el horario, cuántos días tomarlo y qué efectos son normales."
+        "answer": "Claro. Antes de salir le repasamos en español cuánto tomar, a qué horas, por cuántos días y qué molestias son de esperar."
       }
     ],
     "faqsEn": [
       {
         "question": "Does the clinic have a pharmacy?",
-        "answer": "No. After your visit we send your prescription electronically to the pharmacy you choose, near home or work, so you can pick it up when it suits you."
+        "answer": "No. There's no pharmacy inside our Beechnut clinic; when your visit ends, your prescription goes electronically to the pharmacy you name and you stop by whenever you can."
       },
       {
         "question": "What do you need to send the prescription to my pharmacy?",
-        "answer": "Tell us the pharmacy's name and the street or intersection where it is. If you already fill your regular medications there, it's best to choose that one."
+        "answer": "Just the pharmacy's name and which street or corner it's on. If it's the one where you already fill your usual medicines, even better."
       },
       {
         "question": "Will someone explain how to take my medication?",
-        "answer": "Yes. Before you leave, we go over the dose, timing, how many days to take it and which effects are normal, in Spanish."
+        "answer": "Of course. Before you go, we review in Spanish how much to take, at what times, for how many days and which side effects to expect."
       }
     ]
   }
