@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
+## Tanda 94 — cambios del 2026-12-25 (LinkedIn de empresa en el pie y sameAs)
+
+- [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-25
+
 ## Tanda 90
 
 - [ ] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-11-18 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-03 · 17 impr.
