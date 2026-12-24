@@ -1,0 +1,192 @@
+{
+ "en|services|condiciones-cronicas": {
+  "t": "Diabetes, Hypertension & Cholesterol Care | Cruz 4",
+  "d": "Diabetes, hypertension and dyslipidemia management on Beechnut St, Houston. Lab work and follow-up in Spanish, with affordable pricing."
+ },
+ "es|services|tiroides": {
+  "t": "Exámenes y Tratamiento de la Tiroides | Clínica Hispana Cruz 4",
+  "d": "Exámenes y tratamiento de la tiroides en Beechnut St, Houston. Pruebas de laboratorio y control en español, con precios accesibles."
+ },
+ "en|services|tiroides": {
+  "t": "Thyroid Testing & Treatment | Clínica Hispana Cruz 4",
+  "d": "Thyroid testing and treatment on Beechnut St, Houston. Lab tests and follow-up in Spanish, with affordable pricing."
+ },
+ "es|services|alergias": {
+  "t": "Exámenes y Tratamiento de Alergias | Clínica Hispana Cruz 4",
+  "d": "Exámenes y tratamiento de alergias en Beechnut St, Houston. Diagnóstico y manejo en español, con precios accesibles."
+ },
+ "en|services|alergias": {
+  "t": "Allergy Testing & Treatment | Clínica Hispana Cruz 4",
+  "d": "Allergy testing and treatment on Beechnut St, Houston. Diagnosis and management in Spanish, with affordable pricing."
+ },
+ "es|services|enfermedades-respiratorias": {
+  "t": "Pruebas de Flu y COVID y Enfermedades Respiratorias | Cruz 4",
+  "d": "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Beechnut St, Houston. Sin cita previa, en español."
+ },
+ "en|services|enfermedades-respiratorias": {
+  "t": "Flu & COVID Testing and Respiratory Illness Care | Cruz 4",
+  "d": "Flu and COVID testing and respiratory illness treatment on Beechnut St, Houston. Walk-ins welcome, in Spanish."
+ },
+ "es|services|examen-fisico-escolar": {
+  "t": "Examen Físico Escolar y Deportivo en Houston | Cruz 4"
+ },
+ "es|services|prueba-embarazo": {
+  "t": "Examen y Diagnóstico de Embarazo | Clínica Hispana Cruz 4",
+  "d": "Examen y diagnóstico de embarazo en Beechnut St, Houston. Pruebas confiables y orientación en español, con precios accesibles."
+ },
+ "en|services|prueba-embarazo": {
+  "t": "Pregnancy Testing & Confirmation | Clínica Hispana Cruz 4",
+  "d": "Pregnancy testing and confirmation on Beechnut St, Houston. Reliable tests and guidance in Spanish, with affordable pricing."
+ },
+ "es|services|anticonceptivos": {
+  "t": "Tratamientos Anticonceptivos | Clínica Hispana Cruz 4",
+  "d": "Tratamientos anticonceptivos en Beechnut St, Houston: orientación, pastillas e inyección. En español, con precios accesibles."
+ },
+ "en|services|anticonceptivos": {
+  "t": "Contraceptive Methods | Clínica Hispana Cruz 4",
+  "d": "Contraceptive methods on Beechnut St, Houston: guidance, pills and injection. In Spanish, with affordable pricing."
+ },
+ "es|services|extraccion-implantes": {
+  "t": "Extracción de Implantes Subdérmicos | Clínica Hispana Cruz 4",
+  "d": "Extracción de implantes subdérmicos en Beechnut St, Houston, procedimiento seguro y en español. Con precios accesibles."
+ },
+ "en|services|extraccion-implantes": {
+  "t": "Subdermal Implant Removal | Clínica Hispana Cruz 4",
+  "d": "Subdermal implant removal on Beechnut St, Houston, a safe procedure in Spanish. With affordable pricing."
+ },
+ "es|services|examenes-sangre": {
+  "t": "Análisis y Exámenes de Sangre | Laboratorio | Cruz 4",
+  "d": "Análisis de sangre en Beechnut St, Houston: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles."
+ },
+ "en|services|examenes-sangre": {
+  "t": "Blood Tests | Lab | Clínica Hispana Cruz 4",
+  "d": "Blood tests on Beechnut St, Houston: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, with affordable pricing."
+ },
+ "es|services|infecciones-urinarias": {
+  "t": "Examen de Orina y Tratamiento de Infecciones Urinarias | Cruz 4",
+  "d": "Examen de orina y tratamiento de infecciones urinarias en Beechnut St, Houston, el mismo día. En español, con precios accesibles."
+ },
+ "en|services|infecciones-urinarias": {
+  "t": "Urinalysis & Urinary Infection Treatment | Clínica Hispana Cruz 4",
+  "d": "Urinalysis and urinary infection treatment on Beechnut St, Houston, same day. In Spanish, with affordable pricing."
+ },
+ "es|services|examen-heces": {
+  "t": "Exámenes de Heces Fecales | Clínica Hispana Cruz 4",
+  "d": "Exámenes de heces fecales en Beechnut St, Houston. Detección de parásitos e infecciones, en español, con precios accesibles."
+ },
+ "en|services|examen-heces": {
+  "t": "Stool Tests | Clínica Hispana Cruz 4",
+  "d": "Stool tests on Beechnut St, Houston. Detection of parasites and infections, in Spanish, with affordable pricing."
+ },
+ "es|services|prueba-strep": {
+  "t": "Prueba de Estreptococo (Strep Test) | Clínica Hispana Cruz 4",
+  "d": "Prueba de estreptococo (strep test) en Beechnut St, Houston. Resultado rápido y tratamiento en español, con precios accesibles."
+ },
+ "en|services|prueba-strep": {
+  "t": "Strep Test | Clínica Hispana Cruz 4",
+  "d": "Strep test on Beechnut St, Houston. Fast result and treatment in Spanish, with affordable pricing."
+ },
+ "es|services|prueba-tuberculosis": {
+  "t": "Examen de Tuberculosis (TB) | Clínica Hispana Cruz 4",
+  "d": "Examen de tuberculosis (TB/PPD) en Beechnut St, Houston. Para trabajo y escuela, en español, con precios accesibles."
+ },
+ "en|services|prueba-tuberculosis": {
+  "t": "Tuberculosis (TB) Test | Clínica Hispana Cruz 4",
+  "d": "Tuberculosis (TB/PPD) test on Beechnut St, Houston. For work and school, in Spanish, with affordable pricing."
+ },
+ "es|services|enfermedades-transmision-sexual": {
+  "t": "Pruebas de Enfermedades de Transmisión Sexual (STD) | Cruz 4",
+  "d": "Pruebas de ETS/STD confidenciales en Beechnut St, Houston. Resultados y tratamiento en español, con precios accesibles."
+ },
+ "en|services|enfermedades-transmision-sexual": {
+  "t": "Sexually Transmitted Disease (STD) Testing | Cruz 4",
+  "d": "Confidential STD testing on Beechnut St, Houston. Results and treatment in Spanish, with affordable pricing."
+ },
+ "es|services|examen-alcohol-drogas": {
+  "t": "Exámenes de Alcohol y Drogas | Clínica Hispana Cruz 4",
+  "d": "Exámenes de alcohol y drogas en Beechnut St, Houston. Para empleo y trámites, en español, con precios accesibles."
+ },
+ "en|services|examen-alcohol-drogas": {
+  "t": "Alcohol & Drug Testing | Clínica Hispana Cruz 4",
+  "d": "Alcohol and drug testing on Beechnut St, Houston. For employment and paperwork, in Spanish, with affordable pricing."
+ },
+ "es|services|electrocardiograma": {
+  "t": "Electrocardiograma (EKG) | Clínica Hispana Cruz 4",
+  "d": "Electrocardiograma EKG en Beechnut St, Houston, rápido y sin dolor. Resultados y atención en español, con precios accesibles."
+ },
+ "en|services|electrocardiograma": {
+  "t": "Electrocardiogram (EKG) | Clínica Hispana Cruz 4",
+  "d": "Electrocardiogram EKG on Beechnut St, Houston, fast and painless. Results and care in Spanish, with affordable pricing."
+ },
+ "es|services|ultrasonido": {
+  "t": "Ultrasonido y Ecografía | Clínica Hispana Cruz 4",
+  "d": "Ultrasonido y ecografía en Beechnut St, Houston: abdominal, pélvico y de embarazo. En español, con precios accesibles."
+ },
+ "en|services|ultrasonido": {
+  "t": "Ultrasound & Sonography | Clínica Hispana Cruz 4",
+  "d": "Ultrasound and sonography on Beechnut St, Houston: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing."
+ },
+ "es|services|examen-dot": {
+  "t": "Examen Físico DOT - Licencia CDL | Clínica Hispana Cruz 4"
+ },
+ "en|services|examen-dot": {
+  "t": "DOT Physical Exam - CDL License | Clínica Hispana Cruz 4"
+ },
+ "es|services|examenes-inmigracion": {
+  "t": "Examen Médico de Inmigración I-693 | Clínica Hispana Cruz 4"
+ },
+ "en|services|examenes-inmigracion": {
+  "t": "Immigration Medical Exam I-693 | Clínica Hispana Cruz 4"
+ },
+ "es|services|vacunas": {
+  "t": "Vacunas contra la Influenza y Toxoide Tetánico | Cruz 4",
+  "d": "Vacunas de flu y toxoide tetánico en Beechnut St, Houston. Aplicación por personal médico en español, con precios accesibles."
+ },
+ "en|services|vacunas": {
+  "t": "Flu and Tetanus (Tdap) Vaccines | Clínica Hispana Cruz 4",
+  "d": "Flu and tetanus vaccines on Beechnut St, Houston. Administered by medical staff in Spanish, with affordable pricing."
+ },
+ "es|services|suturas-heridas": {
+  "t": "Suturas de Heridas | Clínica Hispana Cruz 4",
+  "d": "Suturas de heridas en Beechnut St, Houston. Cierre de cortes y heridas en español, con precios accesibles."
+ },
+ "en|services|suturas-heridas": {
+  "t": "Wound Suturing | Clínica Hispana Cruz 4",
+  "d": "Wound suturing on Beechnut St, Houston. Closing cuts and wounds in Spanish, with affordable pricing."
+ },
+ "es|services|curacion-heridas": {
+  "t": "Cura y Curación de Heridas | Clínica Hispana Cruz 4",
+  "d": "Cura y curación de heridas en Beechnut St, Houston. Limpieza y vendajes en español, con precios accesibles."
+ },
+ "en|services|curacion-heridas": {
+  "t": "Wound Care | Clínica Hispana Cruz 4",
+  "d": "Wound care on Beechnut St, Houston. Cleaning and dressings in Spanish, with affordable pricing."
+ },
+ "es|services|cirugias-menores": {
+  "t": "Cirugías Menores | Clínica Hispana Cruz 4",
+  "d": "Cirugías menores en Beechnut St, Houston: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles."
+ },
+ "en|services|cirugias-menores": {
+  "t": "Minor Surgery | Clínica Hispana Cruz 4",
+  "d": "Minor surgery on Beechnut St, Houston: moles, cysts and lipomas. Outpatient procedure in Spanish, with affordable pricing."
+ },
+ "es|services|drenaje-abscesos": {
+  "t": "Drenaje de Abscesos | Clínica Hispana Cruz 4",
+  "d": "Drenaje de abscesos en Beechnut St, Houston. Tratamiento de infecciones de piel en español, con precios accesibles."
+ },
+ "en|services|drenaje-abscesos": {
+  "t": "Abscess Drainage | Clínica Hispana Cruz 4",
+  "d": "Abscess drainage on Beechnut St, Houston. Treatment of skin infections in Spanish, with affordable pricing."
+ },
+ "es|services|unas-encarnadas": {
+  "t": "Extracción de Uñas Encarnadas | Clínica Hispana Cruz 4",
+  "d": "Extracción de uñas encarnadas en Beechnut St, Houston. Procedimiento con anestesia local en español, con precios accesibles."
+ },
+ "en|services|unas-encarnadas": {
+  "t": "Ingrown Toenail Removal | Clínica Hispana Cruz 4",
+  "d": "Ingrown toenail removal on Beechnut St, Houston. Procedure with local anesthesia in Spanish, with affordable pricing."
+ },
+ "en|blog|atencion-medica-sin-seguro-houston": {
+  "t": "Healthcare Without Insurance in Houston: Affordable Options | Cruz 4"
+ }
+}

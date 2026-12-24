@@ -45,6 +45,7 @@ import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
 import { I693_SERVICE_SLUGS } from "@/lib/pausas";
 import { getPostsForService } from "@/lib/blog";
 
+import { metaUnica } from "@/lib/meta-unica";
 const iconMap: Record<string, React.ElementType> = {
   Stethoscope,
   FirstAid,
@@ -84,7 +85,7 @@ export async function generateStaticParams() {
   );
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+async function metadataBase({ params }: Props): Promise<Metadata> {
   const { slug, locale } = await params;
   const rawService = SERVICES.find((s) => s.slug === slug);
 
@@ -517,4 +518,9 @@ function ServiceContent({ content }: { content: string }) {
       })}
     </div>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale, slug } = await props.params;
+  return metaUnica(await metadataBase(props), "services", locale, slug);
 }
