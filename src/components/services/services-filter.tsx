@@ -1,8 +1,7 @@
 "use client";
 
-import { useState, type ComponentType, type SVGProps } from "react";
+import { useEffect, useState, type ComponentType, type SVGProps } from "react";
 import Image from "next/image";
-import { useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import {
   Activity,
@@ -82,17 +81,20 @@ interface ServicesFilterProps {
 
 export function ServicesFilter({ services, categories }: ServicesFilterProps) {
   const t = useTranslations("services");
-  const searchParams = useSearchParams();
+  const [activeCategory, setActiveCategory] = useState<string>("all");
+  const [query, setQuery] = useState<string>("");
 
-  // Estado inicial desde la URL (deep-link desde el buscador del hero).
-  const catParam = searchParams.get("cat") ?? "all";
-  const validCat =
-    catParam === "all" || categories.some((c) => c.id === catParam)
-      ? catParam
-      : "all";
-
-  const [activeCategory, setActiveCategory] = useState<string>(validCat);
-  const [query, setQuery] = useState<string>(searchParams.get("q") ?? "");
+  // Estado inicial desde la URL (deep-link desde el buscador del hero). Se lee
+  // tras montar, no con useSearchParams: ese hook saca todo el listado del HTML
+  // del servidor y Google recibía la página sin los enlaces a los servicios.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const cat = params.get("cat");
+    if (cat && categories.some((c) => c.id === cat)) setActiveCategory(cat);
+    const q = params.get("q");
+    if (q) setQuery(q);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const normalizedQuery = query.trim().toLowerCase();
 
