@@ -43,7 +43,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz4.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-25
 
-## Tanda 108
+## Tanda 117
 
 - [ ] https://www.clinicahispanacruz4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-09-01 · indexada · pedida 2026-11-21 · 24 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-09-12 · indexada · pedida 2026-10-11 · 22 impr.
@@ -56,7 +56,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-18 · indexada · pedida 2026-12-08 · 3 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-06-21 · indexada · pedida 2026-11-19 · 2 impr.
 
-## Tanda 109
+## Tanda 118
 
 - [ ] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-07-28 · indexada · pedida 2026-12-03 · 2 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-29 · indexada · pedida 2026-10-16 · 1 impr.
@@ -69,7 +69,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
 
-## Tanda 110
+## Tanda 119
 
 - [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
@@ -82,7 +82,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-10-16 · 7 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-10-19 · 5 impr.
 
-## Tanda 111
+## Tanda 120
 
 - [ ] https://www.clinicahispanacruz4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-08-22 · indexada · pedida 2026-11-19 · 4 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-06-22 · indexada · pedida 2026-12-06 · 4 impr.
@@ -95,7 +95,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
 
-## Tanda 112
+## Tanda 121
 
 - [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
@@ -108,7 +108,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/blog/bulto-debajo-de-la-piel-quiste-lipoma-ganglio  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
 
-## Tanda 113
+## Tanda 122
 
 - [ ] https://www.clinicahispanacruz4.com/blog/celulitis-infeccion-de-la-piel-roja-caliente-hinchada  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/blog/diabetes-en-la-familia-cuando-hacerse-la-prueba  — cambiada 2026-12-01 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
@@ -121,7 +121,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-10-04 · rastreada 2026-07-18 · rastreada sin indexar · pedida 2026-10-20 · 1 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/blog/bulto-debajo-de-la-piel-quiste-lipoma-ganglio  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
 
-## Tanda 114
+## Tanda 123
 
 - [ ] https://www.clinicahispanacruz4.com/en/blog/celulitis-infeccion-de-la-piel-roja-caliente-hinchada  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-11-18 · descubierta sin indexar · pedida 2026-12-08 · 0 impr.
@@ -134,7 +134,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/blog/piedras-en-el-rinon-o-infeccion-dolor-de-costado  — cambiada 2026-10-15 · sin datos de inspección · pedida 2026-10-18 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/blog/prostata-agrandada-o-cancer-diferencias-psa  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
 
-## Tanda 115
+## Tanda 124
 
 - [ ] https://www.clinicahispanacruz4.com/en/blog/ronchas-y-sarpullidos-en-ninos-alergia-virus-o-picaduras  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/blog/sal-comida-de-casa-bajar-la-presion  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
