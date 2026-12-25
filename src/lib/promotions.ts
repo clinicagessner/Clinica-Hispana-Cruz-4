@@ -42,9 +42,9 @@ const ALL_PROMOS: Promotion[] = [
     titleEn: "Family Checkups: 2 for $179",
     price: "$179",
     description:
-      "Un buen año empieza contigo: 2 chequeos para 2 adultos por $179, cada uno con consulta y análisis de sangre y orina. También Mujer al Día por $149 y Hombre al Día por $99. Escríbenos «SALUD» por WhatsApp. Válido hasta el 15 de enero de 2027, para adultos y sujeto a disponibilidad.",
+      "En Beechnut St recibimos el 2027 con chequeos de a dos: por $179 se revisan dos adultos, y a cada uno le toca consulta, análisis de sangre y de orina. Si vienes por tu cuenta, Mujer al Día cuesta $149 y Hombre al Día $99. Manda «SALUD» a nuestro WhatsApp. La promoción cierra el 15 de enero de 2027, es para adultos y depende de la disponibilidad.",
     descriptionEn:
-      "A good year starts with you: 2 checkups for 2 adults for $179, each with a consultation plus blood and urine tests. Also Women's Checkup for $149 and Men's Checkup for $99. Message us \"SALUD\" on WhatsApp. Valid through January 15, 2027, for adults and subject to availability.",
+      "On Beechnut St we welcome 2027 with checkups for two: $179 covers two adults, and each gets a consultation plus blood and urine tests. Coming on your own? Women's Checkup is $149 and Men's Checkup is $99. Send \"SALUD\" to our WhatsApp. The promotion ends January 15, 2027, is for adults and depends on availability.",
     includes: [
       "En familia, 2 adultos por $179: consulta y análisis de sangre y orina para cada uno",
       "Mujer al Día $149: consulta, análisis de sangre y orina; Papanicolaou si está indicado",
@@ -195,9 +195,9 @@ const ALL_PROMOS: Promotion[] = [
     titleEn: "Prostate warning signs",
     price: null,
     description:
-      "¿Te levantas varias veces en la noche a orinar? Podría ser una señal de que tu próstata necesita atención, sobre todo en hombres mayores de 40.",
+      "Si el baño te despierta más de una vez cada noche, puede que tu próstata esté pidiendo una revisión. Pasa con más frecuencia después de los 40.",
     descriptionEn:
-      "Getting up several times at night to urinate? It could be a sign your prostate needs attention, especially in men over 40.",
+      "If the bathroom wakes you more than once a night, your prostate may be asking for a check. It happens more often after 40.",
     includes: [
       "Chorro débil",
       "Dificultad para empezar a orinar",
