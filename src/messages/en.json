@@ -102,7 +102,7 @@
     "included": "Included in this service",
     "backToServices": "Back to Services",
     "readyToSchedule": "Ready to schedule your appointment?",
-    "callOrVisit": "Call us now or visit us — no appointment needed",
+    "callOrVisit": "Call Clínica Hispana Cruz 4 or visit us — no appointment needed",
     "relatedServices": "Related Services",
     "faqTitle": "Frequently Asked Questions",
     "categoryEspecial": "Primary Service",
@@ -158,7 +158,7 @@
       "hoursWeekday": "Monday - Friday: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Saturday & Sunday: 9:00 AM - 9:00 PM",
       "email": "Email",
-      "footerNote": "We are located in the heart of Houston, with easy access and free parking."
+      "footerNote": "Find us on Beechnut St, Houston, with easy access and free parking."
     }
   },
   "about": {
@@ -221,7 +221,7 @@
     "call": "Call"
   },
   "footer": {
-    "tagline": "Your Hispanic clinic in Houston, TX: your health is our priority",
+    "tagline": "Clínica Hispana Cruz 4: your health is our priority",
     "quickLinks": "Quick Links",
     "contactInfo": "Contact Information",
     "followUs": "Follow Us",
@@ -286,7 +286,7 @@
   "chronicCare": {
     "badge": "Ongoing Care",
     "title": "Chronic Disease Management",
-    "subtitle": "Comprehensive monitoring and treatment program for diabetes, hypertension, high cholesterol, and thyroid conditions. Fast lab results, medication adjustments, and patient education in Spanish.",
+    "subtitle": "Diabetes, hypertension, cholesterol and thyroid: at Clínica Hispana Cruz 4 we handle labs and medication adjustments; on Beechnut St, Houston, education in Spanish.",
     "conditionsTitle": "Conditions we manage",
     "ctaSchedule": "Schedule Appointment",
     "ctaCall": "Call Now",
@@ -306,7 +306,7 @@
     "by": "By",
     "relatedPosts": "Related Articles",
     "ctaTitle": "Need medical attention?",
-    "ctaDescription": "We're here to help. Call now to schedule your appointment or visit our clinic without an appointment.",
+    "ctaDescription": "Clínica Hispana Cruz 4 can help today: call or visit Beechnut St, Houston, no appointment.",
     "callNow": "Call now:"
   }
 }
