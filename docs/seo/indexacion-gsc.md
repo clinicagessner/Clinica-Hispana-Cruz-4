@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 94 — cambios del 2026-12-25 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 25/12/2026
+## Tanda 94 — cambios del 2026-12-25 (LinkedIn de empresa en el pie y sameAs)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/services/farmacia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en/services/farmacia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz4.com/services/extraccion-implantes  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/services/farmacia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/services/farmacia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/services/extraccion-implantes  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-12-24
 
 ## Tanda 96 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
