@@ -88,18 +88,18 @@ export const SERVICES: Service[] = [
       "chronic disease clinic houston"
     ],
     "features": [
-      "Diagnóstico y monitoreo de laboratorio",
       "Control de glucosa, presión y colesterol",
       "Ajuste de medicamentos",
       "Plan de alimentación y hábitos",
-      "Revisión del riesgo cardiovascular"
+      "Revisión del riesgo cardiovascular",
+      "Diagnóstico y monitoreo de laboratorio"
     ],
     "featuresEn": [
-      "Diagnosis and lab monitoring",
       "Glucose, blood pressure and cholesterol control",
       "Medication adjustment",
       "Nutrition and lifestyle plan",
-      "Cardiovascular risk check"
+      "Cardiovascular risk check",
+      "Diagnosis and lab monitoring"
     ],
     "highlighted": true,
     "order": 1
@@ -131,14 +131,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Pruebas de función tiroidea (TSH, T3, T4)",
-      "Diagnóstico de hipo e hipertiroidismo",
       "Tratamiento y ajuste de medicamentos",
+      "Diagnóstico de hipo e hipertiroidismo",
       "Seguimiento en español"
     ],
     "featuresEn": [
       "Thyroid function tests (TSH, T3, T4)",
-      "Diagnosis of hypo- and hyperthyroidism",
       "Treatment and medication adjustment",
+      "Diagnosis of hypo- and hyperthyroidism",
       "Follow-up in Spanish"
     ],
     "highlighted": false,
@@ -171,14 +171,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Evaluación de síntomas y desencadenantes",
-      "Tratamiento de alergias respiratorias y de piel",
       "Manejo de rinitis y congestión",
+      "Tratamiento de alergias respiratorias y de piel",
       "Atención en español"
     ],
     "featuresEn": [
       "Evaluation of symptoms and triggers",
-      "Treatment of respiratory and skin allergies",
       "Management of rhinitis and congestion",
+      "Treatment of respiratory and skin allergies",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -211,14 +211,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Prueba rápida de flu y COVID",
-      "Diagnóstico el mismo día",
       "Tratamiento de gripe, tos y bronquitis",
+      "Diagnóstico el mismo día",
       "Atención sin cita en español"
     ],
     "featuresEn": [
       "Rapid flu and COVID testing",
-      "Same-day diagnosis",
       "Treatment of flu, cough and bronchitis",
+      "Same-day diagnosis",
       "Walk-in care in Spanish"
     ],
     "highlighted": false,
@@ -256,14 +256,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Examen físico completo con signos vitales",
-      "Formularios de escuela, UIL y ligas deportivas",
       "Prueba de tuberculosis y vacuna Tdap disponibles",
+      "Formularios de escuela, UIL y ligas deportivas",
       "Explicación en español para padres y alumnos"
     ],
     "featuresEn": [
       "Full physical with vital signs",
-      "School, UIL and sports-league forms",
       "TB skin test and Tdap vaccine available",
+      "School, UIL and sports-league forms",
       "Explained in Spanish for parents and students"
     ],
     "highlighted": false,
@@ -296,18 +296,18 @@ export const SERVICES: Service[] = [
       "vaginal infection treatment houston"
     ],
     "features": [
-      "Papanicolaou y chequeo ginecológico",
       "Cultivos vaginales",
       "Tratamiento de infecciones vaginales",
       "Ultrasonido e inyección anticonceptiva en la clínica",
-      "Atención privada en español"
+      "Atención privada en español",
+      "Papanicolaou y chequeo ginecológico"
     ],
     "featuresEn": [
-      "Pap smear and gynecological checkup",
       "Vaginal cultures",
       "Treatment of vaginal infections",
       "Ultrasound and birth control shot at the clinic",
-      "Private care in Spanish"
+      "Private care in Spanish",
+      "Pap smear and gynecological checkup"
     ],
     "highlighted": true,
     "order": 6
@@ -339,14 +339,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Prueba de embarazo confiable",
-      "Confirmación médica",
       "Orientación sobre próximos pasos",
+      "Confirmación médica",
       "Atención en español"
     ],
     "featuresEn": [
       "Reliable pregnancy test",
-      "Medical confirmation",
       "Guidance on next steps",
+      "Medical confirmation",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -379,14 +379,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Orientación personalizada",
-      "Pastillas e inyección anticonceptiva",
       "Inicio y seguimiento del método",
+      "Pastillas e inyección anticonceptiva",
       "Atención en español"
     ],
     "featuresEn": [
       "Personalized guidance",
-      "Birth control pills and injection",
       "Method start and follow-up",
+      "Birth control pills and injection",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -419,14 +419,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Procedimiento ambulatorio",
-      "Anestesia local",
       "Personal capacitado",
+      "Anestesia local",
       "Cuidado posterior explicado"
     ],
     "featuresEn": [
       "Outpatient procedure",
-      "Local anesthesia",
       "Trained staff",
+      "Local anesthesia",
       "After-care explained"
     ],
     "highlighted": false,
@@ -459,14 +459,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Antígeno prostático (PSA)",
-      "Chequeo de próstata y síntomas urinarios",
       "Análisis hormonales según síntomas",
+      "Chequeo de próstata y síntomas urinarios",
       "Resultados explicados en español"
     ],
     "featuresEn": [
       "Prostate-specific antigen (PSA)",
-      "Prostate and urinary symptom checkup",
       "Hormone tests based on symptoms",
+      "Prostate and urinary symptom checkup",
       "Results explained in Spanish"
     ],
     "highlighted": true,
@@ -502,14 +502,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Biometría y química sanguínea",
-      "Glucosa, colesterol y triglicéridos",
       "Pruebas de tiroides, hígado y riñón",
+      "Glucosa, colesterol y triglicéridos",
       "Resultados explicados en español"
     ],
     "featuresEn": [
       "CBC and blood chemistry",
-      "Glucose, cholesterol and triglycerides",
       "Thyroid, liver and kidney tests",
+      "Glucose, cholesterol and triglycerides",
       "Results explained in Spanish"
     ],
     "highlighted": true,
@@ -542,14 +542,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Examen de orina en la clínica",
-      "Diagnóstico de infección urinaria",
       "Tratamiento el mismo día",
+      "Diagnóstico de infección urinaria",
       "Atención sin cita en español"
     ],
     "featuresEn": [
       "In-clinic urinalysis",
-      "Diagnosis of urinary infection",
       "Same-day treatment",
+      "Diagnosis of urinary infection",
       "Walk-in care in Spanish"
     ],
     "highlighted": false,
@@ -582,14 +582,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Análisis de heces fecales",
-      "Detección de parásitos e infecciones",
       "Evaluación de síntomas digestivos",
+      "Detección de parásitos e infecciones",
       "Resultados explicados en español"
     ],
     "featuresEn": [
       "Stool analysis",
-      "Detection of parasites and infections",
       "Digestive symptom evaluation",
+      "Detection of parasites and infections",
       "Results explained in Spanish"
     ],
     "highlighted": false,
@@ -622,14 +622,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Prueba rápida de estreptococo",
-      "Resultado el mismo día",
       "Tratamiento si es positivo",
+      "Resultado el mismo día",
       "Atención sin cita en español"
     ],
     "featuresEn": [
       "Rapid strep test",
-      "Same-day result",
       "Treatment if positive",
+      "Same-day result",
       "Walk-in care in Spanish"
     ],
     "highlighted": false,
@@ -662,14 +662,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Prueba cutánea de tuberculosis (PPD)",
-      "Lectura del resultado",
       "Útil para trabajo y escuela",
+      "Lectura del resultado",
       "Atención en español"
     ],
     "featuresEn": [
       "Tuberculosis skin test (PPD)",
-      "Result reading",
       "Useful for work and school",
+      "Result reading",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -702,14 +702,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Pruebas confidenciales y sin juicios",
-      "Evaluación de síntomas y riesgo",
       "Tratamiento disponible",
+      "Evaluación de síntomas y riesgo",
       "Atención en español"
     ],
     "featuresEn": [
       "Confidential, judgment-free testing",
-      "Symptom and risk assessment",
       "Treatment available",
+      "Symptom and risk assessment",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -742,14 +742,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Prueba de drogas para empleo",
-      "Prueba de alcohol",
       "Proceso rápido",
+      "Prueba de alcohol",
       "Documentación del resultado"
     ],
     "featuresEn": [
       "Drug test for employment",
-      "Alcohol test",
       "Fast process",
+      "Alcohol test",
       "Result documentation"
     ],
     "highlighted": false,
@@ -782,14 +782,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Estudio rápido y sin dolor",
-      "Evaluación del ritmo cardiaco",
       "Útil para exámenes médicos",
+      "Evaluación del ritmo cardiaco",
       "Resultados en español"
     ],
     "featuresEn": [
       "Fast and painless test",
-      "Heart-rhythm evaluation",
       "Useful for medical exams",
+      "Heart-rhythm evaluation",
       "Results in Spanish"
     ],
     "highlighted": false,
@@ -822,14 +822,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Ultrasonido abdominal y pélvico",
-      "Ultrasonido de embarazo",
       "Equipo moderno",
+      "Ultrasonido de embarazo",
       "Atención en español"
     ],
     "featuresEn": [
       "Abdominal and pelvic ultrasound",
-      "Pregnancy ultrasound",
       "Modern equipment",
+      "Pregnancy ultrasound",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -862,14 +862,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Certificado DOT el mismo día",
-      "Para licencia CDL",
       "Proceso rápido",
+      "Para licencia CDL",
       "Atención en español"
     ],
     "featuresEn": [
       "Same-day DOT certificate",
-      "For CDL license",
       "Fast process",
+      "For CDL license",
       "Care in Spanish"
     ],
     "highlighted": true,
@@ -902,14 +902,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Médico designado por USCIS (Civil Surgeon)",
-      "Formulario I-693 entregado en sobre sellado",
       "Revisión de vacunas según los CDC",
+      "Formulario I-693 entregado en sobre sellado",
       "Proceso explicado en español"
     ],
     "featuresEn": [
       "USCIS-designated physician (Civil Surgeon)",
-      "Form I-693 delivered in a sealed envelope",
       "Vaccine review per CDC requirements",
+      "Form I-693 delivered in a sealed envelope",
       "Process explained in Spanish"
     ],
     "highlighted": false,
@@ -942,14 +942,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Vacuna contra la influenza (flu)",
-      "Toxoide tetánico",
       "Aplicación por personal médico",
+      "Toxoide tetánico",
       "Atención en español"
     ],
     "featuresEn": [
       "Influenza (flu) vaccine",
-      "Tetanus toxoid",
       "Administered by medical staff",
+      "Tetanus toxoid",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -983,14 +983,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Sueros vitaminados con vitamina B12",
-      "Más energía",
       "Promoción 50% off: $149",
+      "Más energía",
       "Solo Vitaminas: $99 con consulta y examen de orina"
     ],
     "featuresEn": [
       "Vitamin IV drips with vitamin B12",
-      "More energy",
       "Special: 50% off, $149",
+      "More energy",
       "Solo Vitaminas: $99 with visit and urine test"
     ],
     "highlighted": false,
@@ -1023,14 +1023,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Cierre de heridas con suturas",
-      "Limpieza y desinfección",
       "Atención sin cita previa",
+      "Limpieza y desinfección",
       "Indicaciones de cuidado posterior"
     ],
     "featuresEn": [
       "Wound closure with sutures",
-      "Cleaning and disinfection",
       "Walk-ins welcome",
+      "Cleaning and disinfection",
       "After-care instructions"
     ],
     "highlighted": false,
@@ -1063,14 +1063,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Limpieza y desinfección",
-      "Cambio de vendajes",
       "Seguimiento de la cicatrización",
+      "Cambio de vendajes",
       "Atención en español"
     ],
     "featuresEn": [
       "Cleaning and disinfection",
-      "Dressing changes",
       "Healing follow-up",
+      "Dressing changes",
       "Care in Spanish"
     ],
     "highlighted": false,
@@ -1103,14 +1103,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Procedimientos ambulatorios",
-      "Anestesia local",
       "Extracción de lunares, quistes y lipomas",
+      "Anestesia local",
       "Cuidado posterior explicado"
     ],
     "featuresEn": [
       "Outpatient procedures",
-      "Local anesthesia",
       "Removal of moles, cysts and lipomas",
+      "Local anesthesia",
       "After-care explained"
     ],
     "highlighted": false,
@@ -1143,14 +1143,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Drenaje del absceso",
-      "Limpieza y desinfección",
       "Anestesia local",
+      "Limpieza y desinfección",
       "Indicaciones de cuidado posterior"
     ],
     "featuresEn": [
       "Abscess drainage",
-      "Cleaning and disinfection",
       "Local anesthesia",
+      "Cleaning and disinfection",
       "After-care instructions"
     ],
     "highlighted": false,
@@ -1183,14 +1183,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Tratamiento de la uña encarnada",
-      "Anestesia local",
       "Alivio del dolor",
+      "Anestesia local",
       "Indicaciones de cuidado posterior"
     ],
     "featuresEn": [
       "Ingrown toenail treatment",
-      "Local anesthesia",
       "Pain relief",
+      "Local anesthesia",
       "After-care instructions"
     ],
     "highlighted": false,
@@ -1223,14 +1223,14 @@ export const SERVICES: Service[] = [
     ],
     "features": [
       "Receta electrónica a la farmacia que usted elija",
-      "Indicaciones de su tratamiento explicadas en español",
       "Revisión de los medicamentos que ya toma",
+      "Indicaciones de su tratamiento explicadas en español",
       "Sin receta de papel que se pueda perder"
     ],
     "featuresEn": [
       "E-prescription sent to the pharmacy you choose",
-      "Treatment instructions explained in Spanish",
       "Review of the medications you already take",
+      "Treatment instructions explained in Spanish",
       "No paper prescription to lose"
     ],
     "highlighted": false,
