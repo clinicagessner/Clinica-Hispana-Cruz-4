@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 96 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 96 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz4.com/services/tiroides  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz4.com/services/alergias  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz4.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz4.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/blog  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/services/tiroides  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/services/alergias  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/blog  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25
 
 ## Tanda 107 — cambios del 2026-12-25 (listado de servicios en el HTML y metas completas)
 
