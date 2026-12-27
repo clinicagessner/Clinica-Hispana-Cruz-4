@@ -6,27 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz4.com/` (prefijo de URL), cuenta **clinicahispanacruz4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-26; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 82 de 116 URLs del sitemap indexadas · 34 sin indexar (15 desconocida · 11 descubierta sin indexar · 6 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-27; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 82 de 116 URLs del sitemap indexadas · 34 sin indexar (15 desconocida · 11 descubierta sin indexar · 6 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 49 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 96 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
-
-- [x] https://www.clinicahispanacruz4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz4.com/services/tiroides  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz4.com/services/alergias  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz4.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz4.com/services  — cambiada 2026-12-25
-- [x] https://www.clinicahispanacruz4.com/en/services  — cambiada 2026-12-25
-- [x] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-12-25
-- [x] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-12-25
-- [x] https://www.clinicahispanacruz4.com/blog  — cambiada 2026-12-25
-- [x] https://www.clinicahispanacruz4.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25
-
-## Tanda 107 — cambios del 2026-12-25 (listado de servicios en el HTML y metas completas)
+## Tanda 107 — cambios del 2026-12-25 (listado de servicios en el HTML y metas completas)  📨 ENVIADA 27/12/2026
 
 - [ ] https://www.clinicahispanacruz4.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz4.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-25
@@ -34,13 +21,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz4.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz4.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-25
-
-## Tanda 108
-
 - [ ] https://www.clinicahispanacruz4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · pedida 2026-11-21 · 35 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-03 · 17 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-24 · indexada · pedida 2026-11-19 · 16 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-08-25 · indexada · pedida 2026-11-28 · 13 impr.
+
+## Tanda 108
+
 - [ ] https://www.clinicahispanacruz4.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-10-11 · 9 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-18 · rastreada sin indexar · pedida 2026-12-08 · 6 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/examenes-sangre  — cambiada 2026-12-25 · desconocida · pedida 2026-11-24 · 5 impr.
@@ -529,3 +516,16 @@ Sitemap `sitemap.xml` enviado por última vez el 2026-06-21 (0 errores). Detalle
 - [x] https://www.clinicahispanacruz4.com/en/walk-in  — cambiada 2026-12-24
 - [x] https://www.clinicahispanacruz4.com/services/extraccion-implantes  — cambiada 2026-12-24
 - [x] https://www.clinicahispanacruz4.com/walk-in  — cambiada 2026-12-24
+
+## Tanda 96 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
+
+- [x] https://www.clinicahispanacruz4.com/services/examen-fisico-escolar  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/services/tiroides  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/services/alergias  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/en/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz4.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/blog  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-12-25
