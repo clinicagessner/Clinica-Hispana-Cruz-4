@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 107 — cambios del 2026-12-25 (listado de servicios en el HTML y metas completas)  📨 ENVIADA 27/12/2026
+## Tanda 107 — cambios del 2026-12-25 (listado de servicios en el HTML y metas completas)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · pedida 2026-11-21 · 35 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-03 · 17 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-24 · indexada · pedida 2026-11-19 · 16 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-08-25 · indexada · pedida 2026-11-28 · 13 impr.
+- [x] https://www.clinicahispanacruz4.com/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/en/blog/medicos-autorizados-uscis-houston-civil-surgeon  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz4.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · pedida 2026-11-21 · 35 impr.
+- [x] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-03 · 17 impr.
+- [x] https://www.clinicahispanacruz4.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-24 · indexada · pedida 2026-11-19 · 16 impr.
+- [x] https://www.clinicahispanacruz4.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-08-25 · indexada · pedida 2026-11-28 · 13 impr.
 
 ## Tanda 108
 
