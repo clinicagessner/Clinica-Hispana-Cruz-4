@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, IBM_Plex_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
@@ -17,18 +17,49 @@ import { getGooglePlaceData } from "@/lib/google-places";
 import "../globals.css";
 import { ConversionEvents } from "@/components/tracking/conversion-events";
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+// Las fuentes se sirven desde el repositorio (src/fonts) para que la compilación no
+// dependa de Google Fonts. Son los archivos variables del subconjunto latino que servía
+// Google; next/font exige valores literales, por eso el rango Unicode se repite.
+// Las fuentes provisionales ("… Fallback") están en globals.css: las medidas que calcula
+// next/font/local son otras y provocaban saltos al cargar. Sus nombres no pueden llevar
+// números sueltos: next/font los escribe sin comillas y la variable dejaría de ser válida.
+
+const spaceGrotesk = localFont({
+  src: "../../fonts/space-grotesk-latin-variable.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-space-grotesk",
   display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+  fallback: ["Space Grotesk Fallback"],
+  declarations: [
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    },
+  ],
 });
 
-const ibmPlexSans = IBM_Plex_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+// Google publica IBM Plex Sans con font-stretch: 100% (el archivo tiene eje de anchura).
+const ibmPlexSans = localFont({
+  src: "../../fonts/ibm-plex-sans-latin-variable.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-ibm-plex-sans",
   display: "swap",
+  preload: true,
+  adjustFontFallback: false,
+  fallback: ["IBM Plex Sans Fallback"],
+  declarations: [
+    { prop: "font-stretch", value: "100%" },
+    {
+      prop: "unicode-range",
+      value:
+        "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+    },
+  ],
 });
 
 type Props = {
