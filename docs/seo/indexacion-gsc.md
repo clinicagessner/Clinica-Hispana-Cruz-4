@@ -6,28 +6,16 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz4.com/` (prefijo de URL), cuenta **clinicahispanacruz4@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-28; URL Inspection API, datos de hoy 2026-12-28):** 84 de 116 URLs del sitemap indexadas · 32 sin indexar (20 descubierta sin indexar · 7 desconocida · 5 rastreada sin indexar).
+**Estado (actualizado 2026-12-29; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 84 de 116 URLs del sitemap indexadas · 32 sin indexar (20 descubierta sin indexar · 7 desconocida · 5 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 45 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 37 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
+10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 108  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
+## Tanda 109  📨 ENVIADA 29/12/2026
 
-- [x] https://www.clinicahispanacruz4.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-10-11 · 11 impr.
-- [x] https://www.clinicahispanacruz4.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-06 · 5 impr.
-- [x] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-18 · rastreada sin indexar · pedida 2026-12-08 · 5 impr.
-- [x] https://www.clinicahispanacruz4.com/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 4 impr.
-- [x] https://www.clinicahispanacruz4.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-10-16 · 3 impr.
-- [x] https://www.clinicahispanacruz4.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 1 impr.
-- [x] https://www.clinicahispanacruz4.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
-- [x] https://www.clinicahispanacruz4.com/services/cirugias-menores  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
-- [x] https://www.clinicahispanacruz4.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-11-04 · 0 impr.
-- [x] https://www.clinicahispanacruz4.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
-
-## Tanda 109
-
+- [ ] https://www.clinicahispanacruz4.com  — cambiada 2026-12-28 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 6296 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
@@ -37,10 +25,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-12-25 · desconocida · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · pedida 2026-11-21 · 35 impr.
 
 ## Tanda 110
 
+- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-28 · rastreada 2026-12-26 · indexada · pedida 2026-12-25 · 5360 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · pedida 2026-11-21 · 35 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-19 · 28 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-11-28 · 12 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-12 · indexada · pedida 2026-12-06 · 10 impr.
@@ -49,11 +38,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-19 · 5 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-21 · 3 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · pedida 2026-10-19 · 3 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-24 · indexada · pedida 2026-10-22 · 3 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-06 · 2 impr.
 
 ## Tanda 111
 
+- [ ] https://www.clinicahispanacruz4.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-24 · indexada · pedida 2026-10-22 · 3 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-06 · 2 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-31 · rastreada sin indexar · pedida 2026-10-20 · 2 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-11-21 · 1 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-10-16 · 1 impr.
@@ -62,11 +51,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · desconocida · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-strep  — cambiada 2026-12-25 · desconocida · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 
 ## Tanda 112
 
+- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-strep  — cambiada 2026-12-25 · desconocida · pedida 2026-11-28 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/en/services/suturas-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-11-07 · 0 impr.
@@ -529,3 +518,16 @@ Sitemap `sitemap.xml` enviado por última vez el 2026-06-21 (0 errores). Detalle
 - [x] https://www.clinicahispanacruz4.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-07-28 · rastreada sin indexar · pedida 2026-12-03 · 17 impr.
 - [x] https://www.clinicahispanacruz4.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-10-24 · indexada · pedida 2026-11-19 · 16 impr.
 - [x] https://www.clinicahispanacruz4.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-08-25 · indexada · pedida 2026-11-28 · 13 impr.
+
+## Tanda 108  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
+
+- [x] https://www.clinicahispanacruz4.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-11-13 · indexada · pedida 2026-10-11 · 11 impr.
+- [x] https://www.clinicahispanacruz4.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-06 · 5 impr.
+- [x] https://www.clinicahispanacruz4.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-07-18 · rastreada sin indexar · pedida 2026-12-08 · 5 impr.
+- [x] https://www.clinicahispanacruz4.com/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 4 impr.
+- [x] https://www.clinicahispanacruz4.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-07-29 · rastreada sin indexar · pedida 2026-10-16 · 3 impr.
+- [x] https://www.clinicahispanacruz4.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 1 impr.
+- [x] https://www.clinicahispanacruz4.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/services/cirugias-menores  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/services/curacion-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-11-04 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/services/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
