@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 109  📨 ENVIADA 29/12/2026
 
+- [ ] https://www.clinicahispanacruz4.com/blog/regreso-de-mexico-diarrea-fiebre-tos-que-revisar  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.clinicahispanacruz4.com/en/blog/regreso-de-mexico-diarrea-fiebre-tos-que-revisar  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.clinicahispanacruz4.com  — cambiada 2026-12-28 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 6296 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
@@ -23,8 +25,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-12-25 · desconocida · pedida 2026-11-06 · 0 impr.
+## Tanda 113 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-12-29
 
 ## Tanda 110
 
