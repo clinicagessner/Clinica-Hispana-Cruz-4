@@ -145,6 +145,7 @@
       "servicePlaceholder": "Select a service",
       "message": "Message (optional)",
       "messagePlaceholder": "How can we help you?",
+      "sensitiveNote": "Do not share sensitive medical information here. For specific health matters, call us at (281) 588-0033.",
       "submit": "Send Message",
       "submitting": "Sending...",
       "success": "Message sent! We'll contact you soon.",
