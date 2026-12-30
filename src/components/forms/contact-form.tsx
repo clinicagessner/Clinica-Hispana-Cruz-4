@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { CircleNotch, CheckCircle, XCircle } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -16,12 +16,19 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { contactFormSchema, type ContactFormData, serviceOptions } from "@/lib/validations";
+import {
+  contactFormSchema,
+  contactFormSchemaEn,
+  type ContactFormData,
+  serviceOptions,
+} from "@/lib/validations";
 import { sendContactEmail } from "@/app/actions/send-contact-email";
 import { trackEvent } from "@/components/tracking/conversion-events";
 
 export function ContactForm() {
   const t = useTranslations("contact.form");
+  // Solo cambia lo que se lee (opciones y avisos): el dato enviado es el mismo.
+  const isEn = useLocale() === "en";
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const {
@@ -31,7 +38,7 @@ export function ContactForm() {
     reset,
     formState: { errors, isSubmitted },
   } = useForm<ContactFormData>({
-    resolver: zodResolver(contactFormSchema),
+    resolver: zodResolver(isEn ? contactFormSchemaEn : contactFormSchema),
     mode: "onTouched",
     defaultValues: {
       nombre: "",
@@ -163,7 +170,7 @@ export function ContactForm() {
               <SelectContent>
                 {serviceOptions.map((option) => (
                   <SelectItem key={option.value} value={option.value}>
-                    {option.label}
+                    {isEn ? option.labelEn : option.label}
                   </SelectItem>
                 ))}
               </SelectContent>
