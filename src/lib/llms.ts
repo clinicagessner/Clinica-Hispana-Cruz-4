@@ -8,12 +8,19 @@ import {
 import { PROMOS } from "@/lib/promotions";
 import { getServiceFAQs } from "@/lib/service-faqs";
 import { getBlogPosts } from "@/lib/blog";
+import { I693_PAUSADO, I693_SERVICE_SLUGS, I693_AVISO } from "@/lib/pausas";
 import esMessages from "@/messages/es.json";
 import enMessages from "@/messages/en.json";
 
 type Locale = "es" | "en";
 
 const BASE = SITE_CONFIG.baseUrl;
+
+/** Nota de pausa para los servicios pausados (vacía si no lo están). */
+function pausa(slug: string, locale: Locale): string {
+  if (!I693_PAUSADO || !I693_SERVICE_SLUGS.includes(slug)) return "";
+  return locale === "en" ? " (temporarily paused until further notice)" : " (temporalmente pausado hasta nuevo aviso)";
+}
 
 /** URL absoluta. El español no lleva prefijo; el inglés siempre lleva /en. */
 function url(path: string, locale: Locale): string {
@@ -112,6 +119,10 @@ export function buildLlmsTxt(): string {
     `> ${SITE_CONFIG.description} Está en el suroeste de Houston (Beechnut St, cerca de Alief y Sharpstown) y abre de lunes a domingo, de 9 AM a 9 PM.`
   );
   out.push("");
+  if (I693_PAUSADO) {
+    out.push(`> ${I693_AVISO.es.label}: ${I693_AVISO.es.text}`);
+    out.push("");
+  }
 
   out.push("## Datos de la clínica / Clinic details");
   out.push("");
@@ -122,7 +133,7 @@ export function buildLlmsTxt(): string {
   out.push("");
   for (const service of services) {
     out.push(
-      `- ${link(service.title, `/services/${service.slug}`, es)} — ${service.description}`
+      `- ${link(service.title, `/services/${service.slug}`, es)}${pausa(service.slug, es)} — ${service.description}`
     );
   }
   out.push("");
@@ -131,7 +142,7 @@ export function buildLlmsTxt(): string {
   out.push("");
   for (const service of services) {
     out.push(
-      `- ${link(service.titleEn ?? service.title, `/services/${service.slug}`, en)} — ${
+      `- ${link(service.titleEn ?? service.title, `/services/${service.slug}`, en)}${pausa(service.slug, en)} — ${
         service.descriptionEn ?? service.description
       }`
     );
@@ -211,7 +222,7 @@ export function buildLlmsFullTxt(): string {
   out.push("");
 
   for (const service of services) {
-    out.push(`### ${service.title}`);
+    out.push(`### ${service.title}${pausa(service.slug, es)}`);
     out.push("");
     out.push(`${link("Página del servicio", `/services/${service.slug}`, es)}`);
     out.push("");
@@ -231,7 +242,7 @@ export function buildLlmsFullTxt(): string {
       out.push("");
     }
 
-    out.push(`#### ${service.titleEn ?? service.title} (English)`);
+    out.push(`#### ${service.titleEn ?? service.title} (English)${pausa(service.slug, en)}`);
     out.push("");
     out.push(`${link("Service page", `/services/${service.slug}`, en)}`);
     out.push("");

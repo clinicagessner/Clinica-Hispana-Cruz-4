@@ -2,7 +2,7 @@
 
 import { useEffect, useState, type ComponentType, type SVGProps } from "react";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   Activity,
   ArrowRight,
@@ -31,6 +31,7 @@ import {
 
 import { Link } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
+import { I693_PAUSADO, I693_SERVICE_SLUGS } from "@/lib/pausas";
 import type { Service } from "@/types";
 
 type IconComponent = ComponentType<
@@ -81,6 +82,7 @@ interface ServicesFilterProps {
 
 export function ServicesFilter({ services, categories }: ServicesFilterProps) {
   const t = useTranslations("services");
+  const locale = useLocale();
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [query, setQuery] = useState<string>("");
 
@@ -210,6 +212,11 @@ export function ServicesFilter({ services, categories }: ServicesFilterProps) {
                   {service.highlighted && (
                     <span className="inline-block mb-1.5 bg-red-accent text-white text-[10px] font-bold uppercase tracking-wide px-2.5 py-0.5 rounded-full shadow-sm">
                       {t("categoryEspecial")}
+                    </span>
+                  )}
+                  {I693_PAUSADO && I693_SERVICE_SLUGS.includes(service.slug) && (
+                    <span className="inline-block mb-1.5 mr-1.5 bg-amber-100 text-amber-900 text-[10px] font-bold uppercase tracking-wide px-2.5 py-0.5 rounded-full ring-1 ring-amber-300">
+                      {locale === "en" ? "Temporarily paused" : "Temporalmente pausado"}
                     </span>
                   )}
                   <h3 className="text-base md:text-lg font-heading font-bold text-slate-dark leading-snug group-hover:text-blue-primary transition-colors">
