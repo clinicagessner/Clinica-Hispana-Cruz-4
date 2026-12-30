@@ -9,10 +9,8 @@ export const contactFormSchema = z.object({
   telefono: z
     .string()
     .regex(/^\d{10}$/, "El teléfono debe tener exactamente 10 dígitos"),
-  email: z
-    .string()
-    .min(1, "El correo es requerido")
-    .email("Ingrese un correo válido"),
+  // Opcional: vacío es válido; si se escribe algo, tiene que ser un correo.
+  email: z.string().email("Ingrese un correo válido").or(z.literal("")),
   servicio: z.string().min(1, "Seleccione un servicio"),
   mensaje: z
     .string()
@@ -41,10 +39,7 @@ export const contactFormSchemaEn = z.object({
   telefono: z
     .string()
     .regex(/^\d{10}$/, "Phone must be exactly 10 digits"),
-  email: z
-    .string()
-    .min(1, "Email is required")
-    .email("Please enter a valid email"),
+  email: z.string().email("Please enter a valid email").or(z.literal("")),
   servicio: z.string().min(1, "Please select a service"),
   mensaje: z
     .string()
