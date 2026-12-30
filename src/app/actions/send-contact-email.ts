@@ -30,7 +30,9 @@ export async function sendContactEmail(
     SERVICES.find((s) => s.id === servicio)?.title || servicio;
 
   try {
-    await resend.emails.send({
+    // Resend no lanza una excepción cuando rechaza un envío: devuelve
+    // `{ data: null, error }`.
+    const { error: sendError } = await resend.emails.send({
       from: "Nuevo paciente desde el Website <noreply@clinicahispanacruz4.com>",
       to: [CONTACT_INFO.email],
       replyTo: email || undefined,
@@ -105,6 +107,16 @@ export async function sendContactEmail(
         </html>
       `,
     });
+
+    if (sendError) {
+      // Solo nombre y mensaje del error: nunca los datos de la persona.
+      console.error(
+        "Resend rechazó el envío:",
+        sendError.name,
+        sendError.message
+      );
+      return { success: false, error: "Error al enviar el correo" };
+    }
 
     // Send Meta CAPI Lead event (server-side, non-blocking)
     if (options?.eventID) {
