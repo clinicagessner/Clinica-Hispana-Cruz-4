@@ -131,9 +131,7 @@ export function ContactForm() {
 
       {/* Email */}
       <div className="space-y-2">
-        <Label htmlFor="email">
-          {t("email")} <span className="text-destructive">*</span>
-        </Label>
+        <Label htmlFor="email">{t("email")}</Label>
         <Input
           id="email"
           type="email"
