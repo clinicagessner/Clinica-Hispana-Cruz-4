@@ -13,8 +13,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 109  📨 ENVIADA 29/12/2026
+## Tanda 109
 
+- [ ] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-06 · 0 impr.
+## Tanda 113 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-12-29
+
+## Tanda 114 — cambios del 2026-12-30 (I-693 pausado en el listado de servicios (análisis diario))  📨 ENVIADA 30/12/2026
+
+- [ ] https://www.clinicahispanacruz4.com/services  — cambiada 2026-12-30
+- [ ] https://www.clinicahispanacruz4.com/en/services  — cambiada 2026-12-30
 - [ ] https://www.clinicahispanacruz4.com/blog/regreso-de-mexico-diarrea-fiebre-tos-que-revisar  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.clinicahispanacruz4.com/en/blog/regreso-de-mexico-diarrea-fiebre-tos-que-revisar  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.clinicahispanacruz4.com  — cambiada 2026-12-28 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 6296 impr.
@@ -23,12 +34,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz4.com/services/examen-dot  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/examenes-inmigracion  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-28 · 0 impr.
 - [ ] https://www.clinicahispanacruz4.com/services/infecciones-urinarias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-12-25 · desconocida · pedida 2026-12-06 · 0 impr.
-## Tanda 113 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)
-
-- [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-12-29
 
 ## Tanda 110
 
