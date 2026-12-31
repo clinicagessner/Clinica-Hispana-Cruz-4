@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 17 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 113 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)  📨 ENVIADA 31/12/2026
+## Tanda 113 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-12-25 · desconocida · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-30 · rastreada 2026-12-26 · indexada · pedida 2026-12-25 · 2157 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · pedida 2026-11-21 · 7 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-19 · 6 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-12 · indexada · pedida 2026-12-06 · 4 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-19 · 3 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-11-28 · 3 impr.
+- [x] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz4.com/services/vacunas  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz4.com/services/prueba-embarazo  — cambiada 2026-12-25 · desconocida · pedida 2026-11-24 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/services/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/en  — cambiada 2026-12-30 · rastreada 2026-12-26 · indexada · pedida 2026-12-25 · 2157 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-14 · indexada · pedida 2026-11-21 · 7 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-19 · 6 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-12 · indexada · pedida 2026-12-06 · 4 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-11-19 · 3 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-11-28 · 3 impr.
 
 ## Tanda 115
 
