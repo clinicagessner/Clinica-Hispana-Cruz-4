@@ -13,18 +13,26 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 118 — cambios del 2026-12-31 (descripción de portada: I-693 en pausa)  📨 ENVIADA 01/01/2027
+## Tanda 122 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
 
-- [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacruz4.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-23 · indexada · pedida 2026-11-21 · 2 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-06 · 2 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-21 · 1 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-11-19 · 1 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · pedida 2026-10-19 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · desconocida · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicahispanacruz4.com/en/services/electrocardiograma  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-respiratorias  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanacruz4.com/en/services/examen-fisico-escolar  — cambiada 2027-01-02
+- [ ] https://www.clinicahispanacruz4.com/en/services/examen-heces  — cambiada 2027-01-02
+
+## Tanda 118 — cambios del 2026-12-31 (descripción de portada: I-693 en pausa)  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
+
+- [x] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacruz4.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-08-23 · indexada · pedida 2026-11-21 · 2 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-06 · 2 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · pedida 2026-10-21 · 1 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-10-23 · indexada · pedida 2026-11-19 · 1 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-10-29 · indexada · pedida 2026-10-19 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-07-19 · rastreada sin indexar · pedida 2026-11-19 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-10-28 · indexada · pedida 2026-11-21 · 0 impr.
+- [x] https://www.clinicahispanacruz4.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · desconocida · pedida 2026-11-21 · 0 impr.
 
 ## Tanda 119
 
