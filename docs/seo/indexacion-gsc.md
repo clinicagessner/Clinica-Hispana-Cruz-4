@@ -13,6 +13,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 17 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
+## Tanda 118 — cambios del 2026-12-31 (descripción de portada: I-693 en pausa)
+
+- [ ] https://www.clinicahispanacruz4.com/  — cambiada 2026-12-31
+
 ## Tanda 113 — cambios del 2026-12-29 (devueltas de la tanda enviada el 29/12 para dejar sitio al post nuevo)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
 - [x] https://www.clinicahispanacruz4.com/services/sueros-vitaminados  — cambiada 2026-12-29
